@@ -1,0 +1,120 @@
+:root {
+    --font-family: "Poppins", sans-serif;
+    --second-family: "PT Sans", sans-serif;
+    --third-family: "Potta One", sans-serif;
+    --font3: "Baloo Da 2", sans-serif;
+}
+body {
+    font-family: var(--font-family);
+}
+
+#nav .container .nav-item{
+	text-transform: uppercase;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    padding: 18px 20.5px;
+	position: relative;
+}
+#nav .container .nav-item::after{
+	position: absolute;
+	width: 0%;
+    height: 1px;
+    background-color: #353535;
+	content: "";
+	left: 0;
+	bottom: 0;
+	visibility: hidden;
+    opacity: 0;
+	transition: 0.5s ease;
+} 
+#nav .container .nav-item:hover::after {
+    visibility: visible;
+    opacity: 1;
+    width: 100%;
+}
+#hero h5 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+#hero h2 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+}#hero p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 190%;
+    color: #353535;
+}
+#hero a {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+    color: #fff;
+    padding: 16px 40px;
+    background: #fc0;
+    border-radius: 20px;
+}
+#hero .btns{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid;
+    margin-left: 10px;
+	text-decoration: none;
+}
+#hero .rohan img{
+	width: 646px;
+	height: 635px;
+}
+#main{
+	position: relative;
+    background: linear-gradient(135deg, #ffe98a 0%, #fdd835 45%, #ffe98a 100%);
+    
+    overflow: hidden;
+	
+}
+#main .btns{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid;
+    margin-left: 10px;
+	text-decoration: none;
+	border-radius: 30px;
+	padding: 5 30px;
+}
+#main h2{
+	font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+	padding-top: 20px;
+	margin-bottom: 30px;
+
+
+}
+#main p{
+	font-family: var(--second-family);
+    font-size: 16px;
+    line-height: 170%;
+    color: #3d3d3d;
+    max-width: 480px;
+    margin-bottom: 30px;
+}

@@ -1,0 +1,14 @@
+@media (max-width: 768px) {
+	#nav{
+        padding: 20px 10px !important;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+		
+    }
+	#hero .rohan img{
+		width: 446px;
+		height: 435px;
+	}
+	#hero{
+		text-align:center;
+	}
+}
